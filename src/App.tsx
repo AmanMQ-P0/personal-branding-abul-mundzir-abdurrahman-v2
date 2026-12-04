@@ -1,6 +1,10 @@
+import Navbar from './assets/components/layout/Navbar';
+
 function App() {
   return (
-    <h1 className='text-3xl font-bold underline'>Hello React + Tailwind!</h1>
+    <header className='border-2 border-amber-500'>
+      <Navbar />
+    </header>
   );
 }
 
