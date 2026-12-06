@@ -67,7 +67,7 @@ function Navbar() {
               Lainnya
             </summary>
 
-            <div className='mt-xl absolute right-none min-w-48 flex flex-col border border-neutral-500 rounded-lg'>
+            <div className='mt-xl absolute right-none min-w-48 flex flex-col border border-neutral-500 rounded-lg z-100 bg-base-black/60'>
               <a
                 href='#guru'
                 className='text-body-md font-normal w-full text-neutral-300 hover:text-base-white transition-colors h-10 flex justify-start items-center hover:bg-base-white/5 pl-lg'
