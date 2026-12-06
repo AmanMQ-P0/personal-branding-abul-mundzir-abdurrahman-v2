@@ -47,27 +47,29 @@ function Teachers() {
         </p>
       </div>
 
-      {teachers.map((teacher) => (
-        <article
-          key={teacher.institution}
-          className='flex flex-col gap-xl bg-neutral-950 border border-neutral-800 rounded-xl p-3xl'
-        >
-          <h3 className='text-body-xl font-semibold lg:text-display-xs'>
-            {teacher.institution}
-          </h3>
+      <div className='grid grid-cols-1 md:grid-cols-2 gap-xl'>
+        {teachers.map((teacher) => (
+          <article
+            key={teacher.institution}
+            className='flex flex-col gap-xl bg-neutral-950 border border-neutral-800 rounded-xl p-3xl'
+          >
+            <h3 className='text-body-xl font-semibold lg:text-display-xs'>
+              {teacher.institution}
+            </h3>
 
-          <ul className='flex flex-col'>
-            {teacher.names.map((name) => (
-              <li
-                key={name}
-                className='border-b border-neutral-800 py-md text-body-sm font-normal lg:text-body-lg text-neutral-200 last:border-b-0'
-              >
-                {name}
-              </li>
-            ))}
-          </ul>
-        </article>
-      ))}
+            <ul className='flex flex-col'>
+              {teacher.names.map((name) => (
+                <li
+                  key={name}
+                  className='border-b border-neutral-800 py-md text-body-sm font-normal lg:text-body-lg text-neutral-200 last:border-b-0'
+                >
+                  {name}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }
