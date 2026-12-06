@@ -173,3 +173,95 @@ body {
     animation: none;
   }
 }
+
+/* Hero Orbital Animation */
+
+.hero-orbit-visual {
+  position: absolute;
+  width: 9rem;
+  height: 7rem;
+  margin-block: 0.5rem;
+  perspective: 600px;
+  isolation: isolate;
+}
+
+.hero-orbit {
+  position: absolute;
+  inset: 0.5rem 1rem;
+  border: 1px solid rgba(67, 175, 192, 0.8);
+  border-radius: 50%;
+  box-shadow:
+    0 0 6px rgba(67, 175, 192, 0.7),
+    inset 0 0 6px rgba(67, 175, 192, 0.3);
+}
+
+.hero-orbit-one {
+  animation: orbit-one 10s linear infinite;
+}
+
+.hero-orbit-two {
+  animation: orbit-two 13s linear infinite;
+}
+
+.hero-orbit-three {
+  animation: orbit-three 16s linear infinite;
+}
+
+.hero-orbit-core {
+  position: absolute;
+  width: 0.4rem;
+  height: 0.4rem;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  background: var(--color-primary-100);
+  box-shadow: 0 0 12px 4px rgba(170, 243, 255, 0.6);
+  transform: translate(-50%, -50%);
+  animation: core-pulse 3s ease-in-out infinite;
+}
+
+@keyframes orbit-one {
+  from {
+    transform: rotateX(65deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(65deg) rotateZ(360deg);
+  }
+}
+
+@keyframes orbit-two {
+  from {
+    transform: rotateY(65deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateY(65deg) rotateZ(360deg);
+  }
+}
+
+@keyframes orbit-three {
+  from {
+    transform: rotateX(55deg) rotateY(55deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(55deg) rotateY(55deg) rotateZ(-360deg);
+  }
+}
+
+@keyframes core-pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+    scale: 0.8;
+  }
+  50% {
+    opacity: 1;
+    scale: 1.2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-orbit,
+  .hero-orbit-core {
+    animation: none;
+  }
+}

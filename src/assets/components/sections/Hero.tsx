@@ -3,9 +3,9 @@ import { MoveRight } from 'lucide-react';
 function Hero() {
   return (
     <section id='beranda' className='border-2 border-blue-600'>
-      <div className='flex items-center justify-center md:justify-between gap-xl'>
+      <div className='flex items-center justify-center md:justify-between'>
         {/* Hero Content */}
-        <div className='flex flex-col gap-4xl'>
+        <div className='flex flex-col gap-4xl w-full relative'>
           <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
             PROFIL PRIBADI
           </span>
@@ -22,10 +22,21 @@ function Hero() {
 
           <a
             href='#tentang'
-            className='text-body-sm font-semibold flex items-center justify-center gap-xl bg-primary-300 p-md w-full md:w-70'
+            className='text-body-sm font-semibold flex items-center justify-center gap-xl bg-primary-300 hover:bg-primary-300/80 transition-colors p-md w-full md:w-70'
           >
             Jelajahi Profil <MoveRight />
           </a>
+
+          {/* Orbital Animation */}
+          <div
+            className='hero-orbit-visual absolute top-xl right-5xl'
+            aria-hidden='true'
+          >
+            <div className='hero-orbit hero-orbit-one' />
+            <div className='hero-orbit hero-orbit-two' />
+            <div className='hero-orbit hero-orbit-three' />
+            <div className='hero-orbit-core' />
+          </div>
         </div>
 
         {/* Hero Visual */}
