@@ -1,5 +1,6 @@
 import Navbar from './assets/components/layout/Navbar';
 import Hero from './assets/components/sections/Hero';
+import About from './assets/components/sections/About';
 
 function App() {
   return (
@@ -10,6 +11,8 @@ function App() {
 
       <main className='border-2 border-amber-500 max-w-360 mx-auto w-full px-xl lg:px-20 xl:px-30'>
         <Hero />
+
+        <About />
       </main>
     </>
   );
