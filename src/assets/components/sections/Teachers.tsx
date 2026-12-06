@@ -47,7 +47,7 @@ function Teachers() {
         </p>
       </div>
 
-      <div className='grid grid-cols-1 md:grid-cols-2 gap-xl'>
+      <div className='grid grid-cols-1 md:grid-cols-2 md:gap-xl'>
         {teachers.map((teacher) => (
           <article
             key={teacher.institution}
