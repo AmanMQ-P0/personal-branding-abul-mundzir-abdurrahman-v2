@@ -1,6 +1,6 @@
 function About() {
   return (
-    <section id='tentang' className='border-2 border-blue-600'>
+    <section id='tentang' className='border-2 border-blue-600 pt-7xl'>
       <div className='flex'>
         {/* Section Heading */}
         <div className='border flex flex-col gap-xl'>
