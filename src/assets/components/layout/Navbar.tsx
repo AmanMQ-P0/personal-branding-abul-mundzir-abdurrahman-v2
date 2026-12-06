@@ -12,7 +12,10 @@ function Navbar() {
   };
 
   return (
-    <nav aria-label='Main navigation' className='border-2 border-blue-600'>
+    <nav
+      aria-label='Main navigation'
+      className='border-2 border-blue-600 max-w-360 mx-auto'
+    >
       <div className='flex items-center justify-between'>
         {/* Brand */}
         <a
@@ -101,30 +104,62 @@ function Navbar() {
       {isMenuOpen && (
         <div
           id='mobile-navigation'
-          className='md:hidden flex flex-col fixed inset-0 mt-7xl'
+          className='md:hidden flex flex-col inset-0 z-50 backdrop-blur-sm h-screen pt-4xl'
         >
-          <a href='#beranda' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#beranda'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Beranda
           </a>
-          <a href='#tentang' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#tentang'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Tentang
           </a>
-          <a href='#pendidikan' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#pendidikan'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Pendidikan
           </a>
-          <a href='#keilmuan' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#keilmuan'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Keilmuan
           </a>
-          <a href='#guru' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#guru'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Guru
           </a>
-          <a href='#qiraah' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#qiraah'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Qira'ah
           </a>
-          <a href='#pengalaman-mengajar' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#pengalaman-mengajar'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Pengalaman Mengajar
           </a>
-          <a href='#kitab' className={mobileLinkClassName} onClick={handleMobileLinkClick}>
+          <a
+            href='#kitab'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
             Kitab
           </a>
         </div>

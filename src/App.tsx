@@ -6,8 +6,10 @@ import Education from './assets/components/sections/Education';
 function App() {
   return (
     <>
-      <header className='border-2 border-amber-500 max-w-360 mx-auto w-full px-xl lg:px-20 xl:px-30 fixed z-10 bg-base-black/60 backdrop-blur-sm'>
-        <Navbar />
+      <header className='border-2 border-amber-500 w-full fixed z-10 bg-base-black/60 backdrop-blur-sm'>
+        <div className='max-w-360 mx-auto px-xl lg:px-20 xl:px-30'>
+          <Navbar />
+        </div>
       </header>
 
       <main className='border-2 border-amber-500 max-w-360 mx-auto w-full px-xl lg:px-20 xl:px-30 pt-6xl'>
