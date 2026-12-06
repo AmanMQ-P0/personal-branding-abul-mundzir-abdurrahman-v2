@@ -3,6 +3,7 @@ import Hero from './assets/components/sections/Hero';
 import About from './assets/components/sections/About';
 import Education from './assets/components/sections/Education';
 import FieldsOfStudy from './assets/components/sections/FieldsOfStudy';
+import Teachers from './assets/components/sections/Teachers';
 
 function App() {
   return (
@@ -21,6 +22,8 @@ function App() {
         <Education />
 
         <FieldsOfStudy />
+
+        <Teachers />
       </main>
     </>
   );
