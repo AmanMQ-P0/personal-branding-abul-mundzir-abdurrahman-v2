@@ -1,6 +1,17 @@
 function Education() {
   return (
-    <section id='pendidikan' className='border-2 border-blue-600'>
+    <section
+      id='pendidikan'
+      className='border-2 border-blue-600 education-night-sky relative isolate overflow-hidden'
+    >
+      {/* Meteor Decoration */}
+      <div className='meteor-layer' aria-hidden='true'>
+        <span className='meteor meteor-one' />
+        <span className='meteor meteor-two' />
+        <span className='meteor meteor-three' />
+        <span className='meteor meteor-four' />
+      </div>
+
       <div className='flex flex-col gap-xl'>
         <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
           RIWAYAT PENDIDIKAN
