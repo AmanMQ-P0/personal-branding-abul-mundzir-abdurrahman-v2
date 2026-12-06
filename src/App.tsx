@@ -1,6 +1,7 @@
 import Navbar from './assets/components/layout/Navbar';
 import Hero from './assets/components/sections/Hero';
 import About from './assets/components/sections/About';
+import Education from './assets/components/sections/Education';
 
 function App() {
   return (
@@ -13,6 +14,8 @@ function App() {
         <Hero />
 
         <About />
+
+        <Education />
       </main>
     </>
   );
