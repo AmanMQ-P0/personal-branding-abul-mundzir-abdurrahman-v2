@@ -20,6 +20,7 @@ function Navbar() {
         {/* Brand */}
         <a
           href='#beranda'
+          onClick={handleMobileLinkClick}
           className='text-body-xl font-bold text-neutral-300 hover:text-base-white transition-colors'
         >
           AMAN
