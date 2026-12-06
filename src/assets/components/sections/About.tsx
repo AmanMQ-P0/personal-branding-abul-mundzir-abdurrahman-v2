@@ -3,7 +3,7 @@ function About() {
     <section id='tentang' className='border-2 border-blue-600 pt-7xl'>
       <div className='flex'>
         {/* Section Heading */}
-        <div className='border flex flex-col gap-xl'>
+        <div className='flex flex-col gap-xl'>
           <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
             TENTANG BELIAU
           </span>
