@@ -582,3 +582,32 @@ body {
     display: none;
   }
 }
+
+/* Animated word-reveal */
+
+@keyframes word-reveal {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  5%,
+  85% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quote-word {
+  display: inline-block;
+  opacity: 0;
+  animation: word-reveal 12s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quote-word {
+    opacity: 1;
+    animation: none;
+  }
+}

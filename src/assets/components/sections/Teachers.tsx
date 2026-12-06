@@ -1,3 +1,5 @@
+import AnimatedQuote from './AnimatedQuote';
+
 const teachers = [
   {
     institution: "Ma'had As-Sunnah Makassar",
@@ -48,7 +50,7 @@ function Teachers() {
       </div>
 
       <div className='grid grid-cols-1 md:grid-cols-2 md:gap-xl'>
-        {teachers.map((teacher) => (
+        {teachers.map((teacher, index) => (
           <article
             key={teacher.institution}
             className='flex flex-col gap-xl bg-neutral-950 border border-neutral-800 rounded-xl p-3xl'
@@ -67,6 +69,12 @@ function Teachers() {
                 </li>
               ))}
             </ul>
+
+            {index === 0 && (
+              <div className='hidden md:block bg-neutral-900 py-sm px-md italic rounded-lg'>
+                <AnimatedQuote />
+              </div>
+            )}
           </article>
         ))}
       </div>
