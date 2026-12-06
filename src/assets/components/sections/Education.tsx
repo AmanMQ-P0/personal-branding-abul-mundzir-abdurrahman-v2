@@ -2,7 +2,7 @@ function Education() {
   return (
     <section
       id='pendidikan'
-      className='border-2 border-blue-600 education-night-sky relative isolate overflow-hidden'
+      className='border-2 border-blue-600 education-night-sky relative isolate overflow-hidden pt-7xl'
     >
       {/* Meteor Decoration */}
       <div className='meteor-layer' aria-hidden='true'>
