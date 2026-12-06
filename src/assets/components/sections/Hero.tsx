@@ -29,7 +29,7 @@ function Hero() {
 
           {/* Orbital Animation */}
           <div
-            className='hero-orbit-visual absolute top-xl right-5xl'
+            className='hero-orbit-visual absolute top-xl right-5xl hidden sm:block'
             aria-hidden='true'
           >
             <div className='hero-orbit hero-orbit-one' />
