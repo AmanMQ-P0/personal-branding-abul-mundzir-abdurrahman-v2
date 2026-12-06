@@ -2,7 +2,7 @@ import { MoveRight } from 'lucide-react';
 
 function Hero() {
   return (
-    <section id='beranda' className='border-2 border-blue-600 hero-starfield pt-4xl'>
+    <section id='beranda' className='border-2 border-blue-600 hero-starfield pt-7xl'>
       <div className='flex items-center justify-center md:justify-between'>
         {/* Hero Content */}
         <div className='flex flex-col gap-4xl w-full relative'>
