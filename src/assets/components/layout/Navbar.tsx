@@ -104,7 +104,7 @@ function Navbar() {
       {isMenuOpen && (
         <div
           id='mobile-navigation'
-          className='md:hidden flex flex-col inset-0 z-50 backdrop-blur-sm h-screen pt-4xl'
+          className='md:hidden flex flex-col inset-0 z-50 backdrop-blur-lg h-screen pt-4xl'
         >
           <a
             href='#beranda'
