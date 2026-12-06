@@ -26,7 +26,7 @@ function Education() {
 
       {/* Animated Learning Journey */}
       <div className='min-w-55'>
-        <aside
+        <div
           className='learning-journey'
           aria-label='Timeline perjalanan pendidikan'
         >
@@ -39,7 +39,7 @@ function Education() {
                 2008 — 2011
               </span>
               <h3 className='text-body-lg font-bold lg:text-body-xl'>
-                As Sunnah Parapa
+                Tahfidzul Qur'an As Sunnah Parapa
               </h3>
               <p className='text-body-sm text-neutral-400'>
                 Takalar, Sulawesi Selatan
@@ -85,7 +85,7 @@ function Education() {
               </p>
             </div>
           </article>
-        </aside>
+        </div>
       </div>
     </section>
   );
