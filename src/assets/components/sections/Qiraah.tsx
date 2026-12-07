@@ -23,7 +23,7 @@ function Qiraah() {
   return (
     <section
       id='qiraah'
-      className='qiraah-night-sky relative isolate overflow-hidden border-2 border-blue-600 flex flex-col pt-7xl'
+      className='qiraah-night-sky relative isolate overflow-hidden flex flex-col pt-7xl'
     >
       <div className='qiraah-moon' aria-hidden='true' />
 

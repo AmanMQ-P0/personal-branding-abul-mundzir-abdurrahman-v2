@@ -34,7 +34,7 @@ function Teachers() {
   return (
     <section
       id='guru'
-      className='border-2 border-blue-600 pt-7xl flex flex-col'
+      className='pt-7xl flex flex-col'
     >
       <div className='flex flex-col gap-xl pb-5xl'>
         <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>

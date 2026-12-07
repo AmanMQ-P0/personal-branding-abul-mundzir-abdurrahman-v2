@@ -26,7 +26,7 @@ function TeachingExperience() {
   return (
     <section
       id='pengalaman-mengajar'
-      className='teaching-experience-galaxy relative isolate flex flex-col overflow-hidden border-2 border-blue-600 pt-7xl'
+      className='teaching-experience-galaxy relative isolate flex flex-col overflow-hidden pt-7xl'
     >
       <div className='galaxy-stars' aria-hidden='true' />
 
