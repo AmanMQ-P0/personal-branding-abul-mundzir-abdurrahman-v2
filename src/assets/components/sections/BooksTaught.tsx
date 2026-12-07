@@ -77,7 +77,7 @@ function BooksTaught() {
   return (
     <section
       id='kitab'
-      className='border-2 border-blue-600 relative flex flex-col pt-7xl books-storm isolate overflow-hidden'
+      className='relative flex flex-col pt-7xl books-storm isolate overflow-hidden'
     >
       {/* Background Effects */}
       <div className='storm-rain' aria-hidden='true' />
