@@ -19,7 +19,7 @@ function App() {
         </div>
       </header>
 
-      <main className='border-2 border-amber-500 max-w-360 mx-auto w-full px-xl lg:px-20 xl:px-30 pt-6xl'>
+      <main className='max-w-360 mx-auto w-full px-xl lg:px-20 xl:px-30 pt-6xl'>
         <Hero />
 
         <About />
