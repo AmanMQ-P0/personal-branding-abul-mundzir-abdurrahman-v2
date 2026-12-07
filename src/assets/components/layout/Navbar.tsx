@@ -14,7 +14,7 @@ function Navbar() {
   return (
     <nav
       aria-label='Main navigation'
-      className='border-2 border-blue-600 max-w-360 mx-auto'
+      className='max-w-360 mx-auto'
     >
       <div className='flex items-center justify-between'>
         {/* Brand */}

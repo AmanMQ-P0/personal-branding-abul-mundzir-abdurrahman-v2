@@ -11,7 +11,7 @@ import BooksTaught from './assets/components/sections/BooksTaught';
 function App() {
   return (
     <>
-      <header className='border-2 border-amber-500 w-full fixed z-10 bg-base-black/60 backdrop-blur-sm'>
+      <header className='w-full fixed z-10 bg-base-black/60 backdrop-blur-sm'>
         <div className='max-w-360 mx-auto px-xl lg:px-20 xl:px-30'>
           <Navbar />
         </div>
