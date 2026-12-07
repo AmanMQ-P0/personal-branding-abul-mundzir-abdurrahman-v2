@@ -73,7 +73,7 @@ function TeachingExperience() {
             </div>
 
             {/* Right Content */}
-            <article className='flex flex-col'>
+            <article className='flex flex-col border-2 border-neutral-500 rounded-lg px-xl py-2xl'>
               <div className='md:hidden'>
                 <h3 className='text-body-lg font-semibold lg:text-display-xs'>
                   {experience.institution}
