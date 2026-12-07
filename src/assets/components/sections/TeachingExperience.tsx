@@ -1,0 +1,100 @@
+const teachingExperiences = [
+  {
+    period: '2018–2019',
+    institution: "Ma'had As-Sunnah Makassar",
+    role: 'Tenaga Pengajar',
+    description:
+      "Menjadi salah satu tenaga pengajar di Ma'had As-Sunnah Makassar.",
+  },
+  {
+    period: '2020',
+    institution: "Ma'had As-Sunnah Makassar",
+    role: 'Pengajar Santri',
+    description:
+      'Mengajar santri yang menetap di ma’had pada masa pandemi COVID-19.',
+  },
+  {
+    period: 'Tahun terakhir',
+    institution: 'Darul Hadits Fiyush, Yaman',
+    role: 'Pengajar Halaqah',
+    description:
+      'Membuka halaqah untuk mengajar sebagian orang Indonesia selama tahun terakhir menempuh pendidikan di Darul Hadits Fiyush.',
+  },
+];
+
+function TeachingExperience() {
+  return (
+    <section
+      id='pengalaman-mengajar'
+      className='border-2 border-blue-600 relative flex flex-col pt-7xl'
+    >
+      {/* Section Header */}
+      <div className='flex flex-col gap-xl pb-5xl'>
+        <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
+          PENGALAMAN MENGAJAR
+        </span>
+
+        <h2 className='text-display-md font-semibold lg:text-display-lg'>
+          Perjalanan dalam Mengajar
+        </h2>
+
+        <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
+          Selain menempuh pendidikan, beliau juga memiliki pengalaman mengajar
+          di lingkungan Ma'had As-Sunnah Makassar dan melalui halaqah di Yaman.
+        </p>
+      </div>
+
+      {/* Timeline */}
+      <div className='relative md:grid-cols-[2fr_1px_3fr] gap-x-5xl'>
+        {/* Timeline Line */}
+        <div className='hidden md:block absolute left-[calc(40%+8px)] top-0 h-full w-px bg-neutral-600' />
+
+        {teachingExperiences.map((experience) => (
+          <div
+            key={`${experience.period}-${experience.institution}`}
+            className='relative col-span-3 grid grid-cols-1 md:grid-cols-[2fr_1px_3fr] gap-x-5xl pb-6xl last:pb-0'
+          >
+            {/* Left Content */}
+            <div className='hidden md:flex flex-col items-end text-right'>
+              <h3 className='text-body-lg font-semibold lg:text-display-xs'>
+                {experience.institution}
+              </h3>
+
+              <p className='text-body-sm text-neutral-400'>
+                {experience.period}
+              </p>
+            </div>
+
+            {/* Timeline Node */}
+            <div className='hidden relative md:flex justify-center'>
+              <span className='absolute top-1 size-3 rounded-full bg-neutral-25 ring-4 ring-neutral-800' />
+            </div>
+
+            {/* Right Content */}
+            <article className='flex flex-col'>
+              <div className='md:hidden'>
+                <h3 className='text-body-lg font-semibold lg:text-display-xs'>
+                  {experience.institution}
+                </h3>
+
+                <p className='text-body-sm text-neutral-400'>
+                  {experience.period}
+                </p>
+              </div>
+
+              <span className='text-body-lg font-semibold lg:text-display-xs'>
+                {experience.role}
+              </span>
+
+              <p className='mt-sm text-body-sm font-normal text-neutral-400 lg:text-body-md'>
+                {experience.description}
+              </p>
+            </article>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export default TeachingExperience;
