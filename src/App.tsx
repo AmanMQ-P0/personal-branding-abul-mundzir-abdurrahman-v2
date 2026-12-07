@@ -6,6 +6,7 @@ import FieldsOfStudy from './assets/components/sections/FieldsOfStudy';
 import Teachers from './assets/components/sections/Teachers';
 import Qiraah from './assets/components/sections/Qiraah';
 import TeachingExperience from './assets/components/sections/TeachingExperience';
+import BooksTaught from './assets/components/sections/BooksTaught';
 
 function App() {
   return (
@@ -30,6 +31,8 @@ function App() {
         <Qiraah />
 
         <TeachingExperience />
+
+        <BooksTaught />
       </main>
     </>
   );
