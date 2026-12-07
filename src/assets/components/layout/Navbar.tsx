@@ -12,10 +12,7 @@ function Navbar() {
   };
 
   return (
-    <nav
-      aria-label='Main navigation'
-      className='max-w-360 mx-auto'
-    >
+    <nav aria-label='Main navigation' className='max-w-360 mx-auto'>
       <div className='flex items-center justify-between'>
         {/* Brand */}
         <a
@@ -96,6 +93,12 @@ function Navbar() {
               >
                 Kitab
               </a>
+              <a
+                href='#kontak'
+                className='text-body-md font-normal w-full text-neutral-300 hover:text-base-white transition-colors h-10 flex justify-start items-center hover:bg-base-white/5 pl-lg'
+              >
+                Informasi Kontak
+              </a>
             </div>
           </details>
         </div>
@@ -162,6 +165,13 @@ function Navbar() {
             onClick={handleMobileLinkClick}
           >
             Kitab
+          </a>
+          <a
+            href='#kontak'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
+            Informasi Kontak
           </a>
         </div>
       )}
