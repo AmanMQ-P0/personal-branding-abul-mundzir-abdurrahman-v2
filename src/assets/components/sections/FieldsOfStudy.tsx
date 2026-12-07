@@ -86,9 +86,10 @@ function FieldsOfStudy() {
         </div>
 
         <div className='flex flex-col gap-sm'>
-          {fieldsOfStudy.map((field) => (
+          {fieldsOfStudy.map((field, index) => (
             <details
               key={field.name}
+              open={index === 0}
               className='group rounded-xl border border-neutral-800 bg-neutral-950/70 transition-colors hover:border-neutral-700 open:border-primary-200/40'
             >
               <summary className='flex cursor-pointer list-none items-center justify-between gap-xl p-xl text-body-md font-semibold marker:hidden lg:text-body-lg'>
