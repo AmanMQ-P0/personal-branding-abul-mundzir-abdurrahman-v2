@@ -81,7 +81,6 @@ function BooksTaught() {
     >
       {/* Background Effects */}
       <div className='storm-rain' aria-hidden='true' />
-      <div className='storm-lightning' aria-hidden='true' />
 
       {/* Section Content */}
       <div className='relative z-10 flex flex-col'>
