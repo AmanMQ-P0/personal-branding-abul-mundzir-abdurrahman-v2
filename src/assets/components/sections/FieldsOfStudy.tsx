@@ -70,7 +70,7 @@ const fieldsOfStudy = [
 
 function FieldsOfStudy() {
   return (
-    <section id='keilmuan' className='border-2 border-blue-600 pt-7xl'>
+    <section id='keilmuan' className='pt-7xl'>
       <div className='flex flex-col gap-2xl'>
         <div className='flex flex-col gap-xl'>
           <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
