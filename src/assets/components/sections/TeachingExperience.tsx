@@ -26,10 +26,12 @@ function TeachingExperience() {
   return (
     <section
       id='pengalaman-mengajar'
-      className='border-2 border-blue-600 relative flex flex-col pt-7xl'
+      className='teaching-experience-galaxy relative isolate flex flex-col overflow-hidden border-2 border-blue-600 pt-7xl'
     >
+      <div className='galaxy-stars' aria-hidden='true' />
+
       {/* Section Header */}
-      <div className='flex flex-col gap-xl pb-5xl'>
+      <div className='flex flex-col gap-xl pb-5xl z-10'>
         <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
           PENGALAMAN MENGAJAR
         </span>
@@ -45,7 +47,7 @@ function TeachingExperience() {
       </div>
 
       {/* Timeline */}
-      <div className='relative md:grid-cols-[2fr_1px_3fr] gap-x-5xl'>
+      <div className='relative md:grid-cols-[2fr_1px_3fr] gap-x-5xl z-10'>
         {/* Timeline Line */}
         <div className='hidden md:block absolute left-[calc(40%+8px)] top-0 h-full w-px bg-neutral-600' />
 
