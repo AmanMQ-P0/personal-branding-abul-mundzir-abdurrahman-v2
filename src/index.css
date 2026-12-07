@@ -118,6 +118,10 @@
   --spacing-11xl: 8.75rem;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--color-base-black);
   color: var(--color-base-white);
