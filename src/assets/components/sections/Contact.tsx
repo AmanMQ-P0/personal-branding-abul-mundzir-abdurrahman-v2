@@ -12,7 +12,7 @@ const contactItems = [
   {
     label: 'WhatsApp',
     value: '+62 8xx-xxxx-xxxx',
-    href: '#',
+    href: 'https://wa.me/6282349401784',
     icon: MessageCircle,
   },
   {

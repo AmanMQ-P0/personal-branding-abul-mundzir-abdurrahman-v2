@@ -21,7 +21,7 @@ const navigationLinks = [
 const contactLinks = [
   {
     label: 'WhatsApp',
-    href: '#',
+    href: 'https://wa.me/6282349401784',
     icon: MessageCircle,
   },
   {
