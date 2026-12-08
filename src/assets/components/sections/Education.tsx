@@ -45,25 +45,25 @@ function Education() {
           <article className='learning-journey-item'>
             <span className='learning-journey-node' />
             <div className='flex flex-col gap-xs'>
-              <ScrollReveal delay={0.4}>
+              <ScrollReveal delay={0.1}>
                 <span className='text-body-lg font-normal lg:text-body-xl text-primary-200'>
                   2008 — 2011
                 </span>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.5}>
+              <ScrollReveal delay={0.2}>
                 <h3 className='text-body-lg font-bold lg:text-body-xl'>
                   Tahfidzul Qur'an As Sunnah Parapa
                 </h3>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.6}>
+              <ScrollReveal delay={0.3}>
                 <p className='text-body-sm text-neutral-400'>
                   Takalar, Sulawesi Selatan
                 </p>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.7}>
+              <ScrollReveal delay={0.4}>
                 <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
                   Menghafal Al-Qur'an dan mempelajari dasar-dasar ilmu agama.
                 </p>
@@ -74,25 +74,25 @@ function Education() {
           <article className='learning-journey-item'>
             <span className='learning-journey-node' />
             <div className='flex flex-col gap-xs'>
-              <ScrollReveal delay={0.8}>
+              <ScrollReveal delay={0.1}>
                 <span className='text-body-lg font-normal lg:text-body-xl text-primary-200'>
                   2011 — 2021
                 </span>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.9}>
+              <ScrollReveal delay={0.2}>
                 <h3 className='text-body-lg font-bold lg:text-body-xl'>
                   Ma'had As-Sunnah
                 </h3>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.1}>
+              <ScrollReveal delay={0.3}>
                 <p className='text-body-sm text-neutral-400'>
                   Makassar, Sulawesi Selatan
                 </p>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.11}>
+              <ScrollReveal delay={0.4}>
                 <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
                   Melanjutkan pendidikan dan mempelajari berbagai disiplin ilmu
                   syar'i.
@@ -104,23 +104,23 @@ function Education() {
           <article className='learning-journey-item'>
             <span className='learning-journey-node' />
             <div className='flex flex-col gap-xs'>
-              <ScrollReveal delay={0.12}>
+              <ScrollReveal delay={0.1}>
                 <span className='text-body-lg font-normal lg:text-body-xl text-primary-200'>
                   2021 — 2025
                 </span>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.13}>
+              <ScrollReveal delay={0.2}>
                 <h3 className='text-body-lg font-bold lg:text-body-xl'>
                   Darul Hadits Fiyush
                 </h3>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.14}>
+              <ScrollReveal delay={0.3}>
                 <p className='text-body-sm text-neutral-400'>Lahj, Yaman</p>
               </ScrollReveal>
 
-              <ScrollReveal delay={0.15}>
+              <ScrollReveal delay={0.4}>
                 <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
                   Melanjutkan pendidikan agama dan mempelajari berbagai disiplin
                   ilmu, termasuk qira'ah dan tajwid.
