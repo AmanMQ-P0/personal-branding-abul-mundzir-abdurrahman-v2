@@ -6,6 +6,8 @@ import {
   MessageSquareText,
 } from 'lucide-react';
 
+import ScrollReveal from '../ui/ScrollReveal';
+
 const contactItems = [
   {
     label: 'WhatsApp',
@@ -37,18 +39,24 @@ function Contact() {
   return (
     <section id='kontak' className='relative flex flex-col pt-7xl'>
       <div className='flex flex-col gap-xl pb-5xl'>
-        <span className='text-body-md font-normal text-neutral-25 lg:text-body-xl'>
-          INFORMASI KONTAK
-        </span>
+        <ScrollReveal delay={0.1}>
+          <span className='text-body-md font-normal text-neutral-25 lg:text-body-xl'>
+            INFORMASI KONTAK
+          </span>
+        </ScrollReveal>
 
-        <h2 className='text-display-md font-semibold lg:text-display-lg'>
-          Terhubung dan Bersilaturahmi
-        </h2>
+        <ScrollReveal delay={0.2}>
+          <h2 className='text-display-md font-semibold lg:text-display-lg'>
+            Terhubung dan Bersilaturahmi
+          </h2>
+        </ScrollReveal>
 
-        <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
-          Untuk informasi lebih lanjut, keperluan komunikasi, atau menjalin
-          silaturahmi, silakan hubungi melalui kanal berikut.
-        </p>
+        <ScrollReveal delay={0.3}>
+          <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
+            Untuk informasi lebih lanjut, keperluan komunikasi, atau menjalin
+            silaturahmi, silakan hubungi melalui kanal berikut.
+          </p>
+        </ScrollReveal>
       </div>
 
       <div className='grid grid-cols-1 gap-lg md:grid-cols-2'>
@@ -56,34 +64,35 @@ function Contact() {
           const Icon = item.icon;
 
           return (
-            <a
-              key={item.label}
-              href={item.href}
-              className='group flex items-center justify-between gap-lg rounded-xl border border-neutral-800 bg-neutral-950/70 p-4xl transition-colors duration-300 hover:border-neutral-600'
-            >
-              <div className='flex items-center gap-xl'>
-                <div className='flex size-12 shrink-0 items-center justify-center rounded-lg border border-neutral-800 text-neutral-300'>
-                  <Icon size={22} strokeWidth={1.5} aria-hidden='true' />
+            <ScrollReveal delay={0.4} key={item.label}>
+              <a
+                href={item.href}
+                className='group flex items-center justify-between gap-lg rounded-xl border border-neutral-800 bg-neutral-950/70 p-4xl transition-colors duration-300 hover:border-neutral-600'
+              >
+                <div className='flex items-center gap-xl'>
+                  <div className='flex size-12 shrink-0 items-center justify-center rounded-lg border border-neutral-800 text-neutral-300'>
+                    <Icon size={22} strokeWidth={1.5} aria-hidden='true' />
+                  </div>
+
+                  <div className='flex min-w-0 flex-col gap-xs'>
+                    <span className='text-body-sm text-neutral-400'>
+                      {item.label}
+                    </span>
+
+                    <span className='truncate text-body-md font-medium text-neutral-25'>
+                      {item.value}
+                    </span>
+                  </div>
                 </div>
 
-                <div className='flex min-w-0 flex-col gap-xs'>
-                  <span className='text-body-sm text-neutral-400'>
-                    {item.label}
-                  </span>
-
-                  <span className='truncate text-body-md font-medium text-neutral-25'>
-                    {item.value}
-                  </span>
-                </div>
-              </div>
-
-              <ArrowUpRight
-                size={20}
-                strokeWidth={1.5}
-                className='shrink-0 text-neutral-500 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-neutral-25'
-                aria-hidden='true'
-              />
-            </a>
+                <ArrowUpRight
+                  size={20}
+                  strokeWidth={1.5}
+                  className='shrink-0 text-neutral-500 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-neutral-25'
+                  aria-hidden='true'
+                />
+              </a>
+            </ScrollReveal>
           );
         })}
       </div>
