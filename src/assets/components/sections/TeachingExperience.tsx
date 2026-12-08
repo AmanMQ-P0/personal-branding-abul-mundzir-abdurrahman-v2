@@ -1,3 +1,5 @@
+import ScrollReveal from '../ui/ScrollReveal';
+
 const teachingExperiences = [
   {
     period: '2018–2019',
@@ -32,22 +34,29 @@ function TeachingExperience() {
 
       {/* Section Header */}
       <div className='flex flex-col gap-xl pb-5xl z-10'>
-        <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
-          PENGALAMAN MENGAJAR
-        </span>
+        <ScrollReveal delay={0.1}>
+          <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
+            PENGALAMAN MENGAJAR
+          </span>
+        </ScrollReveal>
 
-        <h2 className='text-display-md font-semibold lg:text-display-lg'>
-          Perjalanan dalam Mengajar
-        </h2>
+        <ScrollReveal delay={0.2}>
+          <h2 className='text-display-md font-semibold lg:text-display-lg'>
+            Perjalanan dalam Mengajar
+          </h2>
+        </ScrollReveal>
 
-        <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
-          Selain menempuh pendidikan, beliau juga memiliki pengalaman mengajar
-          di lingkungan Ma'had As-Sunnah Makassar dan melalui halaqah di Yaman.
-        </p>
+        <ScrollReveal delay={0.3}>
+          <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
+            Selain menempuh pendidikan, beliau juga memiliki pengalaman mengajar
+            di lingkungan Ma'had As-Sunnah Makassar dan melalui halaqah di
+            Yaman.
+          </p>
+        </ScrollReveal>
       </div>
 
       {/* Timeline */}
-      <div className='relative md:grid-cols-[2fr_1px_3fr] gap-x-5xl z-10'>
+      <div className='relative z-10'>
         {/* Timeline Line */}
         <div className='hidden md:block absolute left-[calc(40%+8px)] top-0 h-full w-px bg-neutral-600' />
 
@@ -58,13 +67,17 @@ function TeachingExperience() {
           >
             {/* Left Content */}
             <div className='hidden md:flex flex-col items-end text-right'>
-              <h3 className='text-body-lg font-semibold lg:text-display-xs'>
-                {experience.institution}
-              </h3>
+              <ScrollReveal delay={0.4}>
+                <h3 className='text-body-lg font-semibold lg:text-display-xs'>
+                  {experience.institution}
+                </h3>
+              </ScrollReveal>
 
-              <p className='text-body-sm text-neutral-400'>
-                {experience.period}
-              </p>
+              <ScrollReveal delay={0.5}>
+                <p className='text-body-sm text-neutral-400'>
+                  {experience.period}
+                </p>
+              </ScrollReveal>
             </div>
 
             {/* Timeline Node */}
@@ -73,25 +86,35 @@ function TeachingExperience() {
             </div>
 
             {/* Right Content */}
-            <article className='flex flex-col border-2 border-neutral-500 rounded-lg px-xl py-2xl'>
-              <div className='md:hidden'>
-                <h3 className='text-body-lg font-semibold lg:text-display-xs'>
-                  {experience.institution}
-                </h3>
+            <ScrollReveal delay={0.4}>
+              <article className='flex flex-col border-2 border-neutral-500 rounded-lg px-xl py-2xl'>
+                <div className='md:hidden'>
+                  <ScrollReveal delay={0.3}>
+                    <h3 className='text-body-lg font-semibold lg:text-display-xs'>
+                      {experience.institution}
+                    </h3>
+                  </ScrollReveal>
 
-                <p className='text-body-sm text-neutral-400'>
-                  {experience.period}
-                </p>
-              </div>
+                  <ScrollReveal delay={0.4}>
+                    <p className='text-body-sm text-neutral-400'>
+                      {experience.period}
+                    </p>
+                  </ScrollReveal>
+                </div>
 
-              <span className='text-body-lg font-semibold lg:text-display-xs'>
-                {experience.role}
-              </span>
+                <ScrollReveal delay={0.5}>
+                  <span className='text-body-lg font-semibold lg:text-display-xs'>
+                    {experience.role}
+                  </span>
+                </ScrollReveal>
 
-              <p className='mt-sm text-body-sm font-normal text-neutral-400 lg:text-body-md'>
-                {experience.description}
-              </p>
-            </article>
+                <ScrollReveal delay={0.6}>
+                  <p className='mt-sm text-body-sm font-normal text-neutral-400 lg:text-body-md'>
+                    {experience.description}
+                  </p>
+                </ScrollReveal>
+              </article>
+            </ScrollReveal>
           </div>
         ))}
       </div>
