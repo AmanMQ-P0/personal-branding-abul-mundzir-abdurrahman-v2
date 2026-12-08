@@ -12,7 +12,7 @@ const contactItems = [
   {
     label: 'WhatsApp',
     value: '+62 8xx-xxxx-xxxx',
-    href: 'https://wa.me/6282349401784?text=Assalamu%27alaikum%20warahmatullahi%20wabarakatuh.%0A%0ASaya%20ingin%20menghubungi%20Ustaz%20Abul%20Mundzir%20Abdurrahman%20Alisi.%20Mohon%20izin%20untuk%20menyampaikan%20keperluan%20saya%20melalui%20WhatsApp%20ini.%0A%0AJazakallahu%20khairan.',
+    href: 'https://wa.me/6282349401784?text=Assalamu%27alaikum%20warahmatullahi%20wabarakatuh.%0A%0ASaya%20ingin%20menghubungi%20Ustadz%20Abul%20Mundzir%20Abdurrahman%20Alisi.%20Mohon%20izin%20untuk%20menyampaikan%20keperluan%20saya%20melalui%20WhatsApp%20ini.%0A%0AJazakallahu%20khairan.',
     icon: MessageCircle,
   },
   {
