@@ -1,5 +1,7 @@
 import { ChevronDown } from 'lucide-react';
 
+import ScrollReveal from '../ui/ScrollReveal';
+
 const fieldsOfStudy = [
   {
     name: 'Ilmu Aqidah',
@@ -73,37 +75,48 @@ function FieldsOfStudy() {
     <section id='keilmuan' className='pt-7xl'>
       <div className='flex flex-col gap-2xl'>
         <div className='flex flex-col gap-xl'>
-          <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
-            BIDANG KEILMUAN
-          </span>
-          <h2 className='text-display-md font-semibold lg:text-display-lg'>
-            Ilmu-Ilmu yang Dipelajari
-          </h2>
-          <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
-            Berbagai disiplin ilmu agama dan bahasa Arab yang dipelajari selama
-            perjalanan menuntut ilmu.
-          </p>
+          <ScrollReveal delay={0.1}>
+            <span className='text-body-md font-normal lg:text-body-xl text-neutral-25'>
+              BIDANG KEILMUAN
+            </span>
+          </ScrollReveal>
+
+          <ScrollReveal delay={0.2}>
+            <h2 className='text-display-md font-semibold lg:text-display-lg'>
+              Ilmu-Ilmu yang Dipelajari
+            </h2>
+          </ScrollReveal>
+
+          <ScrollReveal delay={0.3}>
+            <p className='text-body-sm font-normal lg:text-body-lg text-neutral-400'>
+              Berbagai disiplin ilmu agama dan bahasa Arab yang dipelajari
+              selama perjalanan menuntut ilmu.
+            </p>
+          </ScrollReveal>
         </div>
 
         <div className='flex flex-col gap-sm'>
           {fieldsOfStudy.map((field, index) => (
-            <details
-              key={field.name}
-              open={index === 0}
-              className='group rounded-xl border border-neutral-800 bg-neutral-950/70 transition-colors hover:border-neutral-700 open:border-primary-200/40'
-            >
-              <summary className='flex cursor-pointer list-none items-center justify-between gap-xl p-xl text-body-md font-semibold marker:hidden lg:text-body-lg'>
-                {field.name}
+            <ScrollReveal delay={0.2} key={field.name}>
+              <details
+                open={index === 0}
+                className='group rounded-xl border border-neutral-800 bg-neutral-950/70 transition-colors hover:border-neutral-700 open:border-primary-200/40'
+              >
+                <summary className='flex cursor-pointer list-none items-center justify-between gap-xl p-xl text-body-md font-semibold marker:hidden lg:text-body-lg'>
+                  {field.name}
 
-                <ChevronDown
-                  size={20}
-                  className='shrink-0 text-neutral-400 transition-transform duration-300 group-open:rotate-180'
-                />
-              </summary>
-              <p className='px-xl pb-xl text-body-sm leading-relaxed text-neutral-400 lg:text-body-md'>
-                {field.description}
-              </p>
-            </details>
+                  <ChevronDown
+                    size={20}
+                    className='shrink-0 text-neutral-400 transition-transform duration-300 group-open:rotate-180'
+                  />
+                </summary>
+                <ScrollReveal delay={0.2}>
+                  <p className='px-xl pb-xl text-body-sm leading-relaxed text-neutral-400 lg:text-body-md'>
+                    {field.description}
+                  </p>
+                </ScrollReveal>
+              </details>
+            </ScrollReveal>
           ))}
         </div>
       </div>
