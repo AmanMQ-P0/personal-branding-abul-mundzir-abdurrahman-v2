@@ -7,7 +7,7 @@ import Teachers from './assets/components/sections/Teachers';
 import Qiraah from './assets/components/sections/Qiraah';
 import TeachingExperience from './assets/components/sections/TeachingExperience';
 import BooksTaught from './assets/components/sections/BooksTaught';
-import WrittenWork from './assets/components/sections/writtenWork';
+import WrittenWork from './assets/components/sections/WrittenWork';
 import Contact from './assets/components/sections/Contact';
 import Footer from './assets/components/layout/Footer';
 
