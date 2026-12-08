@@ -1,5 +1,7 @@
 import { BookOpen } from 'lucide-react';
 
+import ScrollReveal from '../ui/ScrollReveal';
+
 const bookGroups = [
   {
     institution: "Ma'had As-Sunnah Makassar",
@@ -86,19 +88,25 @@ function BooksTaught() {
       <div className='relative z-10 flex flex-col'>
         {/* Section Header */}
         <div className='flex flex-col gap-xl pb-5xl'>
-          <span className='text-body-md font-normal text-neutral-25 lg:text-body-xl'>
-            KITAB-KITAB YANG PERNAH DIAJARKAN
-          </span>
+          <ScrollReveal delay={0.1}>
+            <span className='text-body-md font-normal text-neutral-25 lg:text-body-xl'>
+              KITAB-KITAB YANG PERNAH DIAJARKAN
+            </span>
+          </ScrollReveal>
 
-          <h2 className='text-display-md font-semibold lg:text-display-lg'>
-            Karya-Karya yang Pernah Dipelajari Bersama
-          </h2>
+          <ScrollReveal delay={0.2}>
+            <h2 className='text-display-md font-semibold lg:text-display-lg'>
+              Karya-Karya yang Pernah Dipelajari Bersama
+            </h2>
+          </ScrollReveal>
 
-          <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
-            Berikut adalah kitab-kitab yang pernah diajarkan dalam perjalanan
-            mengajar di Ma'had As-Sunnah Makassar dan Darul Hadits Fiyush,
-            Yaman.
-          </p>
+          <ScrollReveal delay={0.3}>
+            <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
+              Berikut adalah kitab-kitab yang pernah diajarkan dalam perjalanan
+              mengajar di Ma'had As-Sunnah Makassar dan Darul Hadits Fiyush,
+              Yaman.
+            </p>
+          </ScrollReveal>
         </div>
 
         {/* Book Groups */}
@@ -108,42 +116,54 @@ function BooksTaught() {
               {/* Group Header */}
               <div className='flex flex-wrap items-center justify-between gap-md'>
                 <div className='flex flex-col gap-xs'>
-                  <h3 className='text-body-lg font-semibold lg:text-display-xs'>
-                    {group.institution}
-                  </h3>
+                  <ScrollReveal delay={0.1}>
+                    <h3 className='text-body-lg font-semibold lg:text-display-xs'>
+                      {group.institution}
+                    </h3>
+                  </ScrollReveal>
 
-                  <p className='text-body-sm text-neutral-400'>
-                    {group.period}
-                  </p>
+                  <ScrollReveal delay={0.2}>
+                    <p className='text-body-sm text-neutral-400'>
+                      {group.period}
+                    </p>
+                  </ScrollReveal>
                 </div>
 
-                <span className='rounded-full border border-neutral-700 px-lg py-xs text-body-xs text-neutral-300'>
-                  {group.books.length} Kitab
-                </span>
+                <ScrollReveal delay={0.2}>
+                  <span className='rounded-full border border-neutral-700 px-lg py-xs text-body-xs text-neutral-300'>
+                    {group.books.length} Kitab
+                  </span>
+                </ScrollReveal>
               </div>
 
               {/* Book Cards */}
               <div className='grid grid-cols-1 gap-lg md:grid-cols-2 lg:grid-cols-3'>
                 {group.books.map((book) => (
                   <article
-                    key={book.title}
+                    key={`${book.title}-${book.author}`}
                     className='flex flex-col gap-lg rounded-xl border border-neutral-800 bg-neutral-950/70 p-4xl transition-colors duration-300 hover:border-neutral-600'
                   >
-                    <BookOpen
-                      size={24}
-                      strokeWidth={1.5}
-                      className='text-neutral-300'
-                      aria-hidden='true'
-                    />
+                    <ScrollReveal delay={0.2}>
+                      <BookOpen
+                        size={24}
+                        strokeWidth={1.5}
+                        className='text-neutral-300'
+                        aria-hidden='true'
+                      />
+                    </ScrollReveal>
 
                     <div className='flex flex-1 flex-col gap-sm'>
-                      <h4 className='text-body-md font-semibold text-neutral-25 lg:text-body-lg'>
-                        {book.title}
-                      </h4>
+                      <ScrollReveal delay={0.3}>
+                        <h4 className='text-body-md font-semibold text-neutral-25 lg:text-body-lg'>
+                          {book.title}
+                        </h4>
+                      </ScrollReveal>
 
-                      <p className='text-body-sm text-neutral-400'>
-                        {book.author}
-                      </p>
+                      <ScrollReveal delay={0.4}>
+                        <p className='text-body-sm text-neutral-400'>
+                          {book.author}
+                        </p>
+                      </ScrollReveal>
                     </div>
                   </article>
                 ))}
