@@ -14,6 +14,8 @@ const navigationLinks = [
   { label: "Qira'ah", href: '#qiraah' },
   { label: 'Pengalaman Mengajar', href: '#pengalaman-mengajar' },
   { label: 'Kitab', href: '#kitab' },
+  { label: 'Karya Tulis', href: '#karya-tulis' },
+  { label: 'Kontak', href: '#kontak' },
 ];
 
 const contactLinks = [
