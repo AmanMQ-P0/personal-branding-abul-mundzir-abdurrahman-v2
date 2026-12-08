@@ -17,7 +17,7 @@ const contactItems = [
   },
   {
     label: 'Email',
-    value: 'abulmundzirabdurrahman...',
+    value: 'abulmundzirabdurra...',
     href: 'mailto:abulmundzirabdurrahman@gmail.com',
     icon: Mail,
   },
