@@ -1,38 +1,58 @@
+import { BookOpen, Download, ArrowUpRight } from 'lucide-react';
 import bookCover from '../../images/img-catatan-ringkas-dalam-belajar.jpg';
 
-function WrittenWork() {
-  const bookUrl = '/books/catatan-ringkas-dalam-belajar.pdf';
+const bookUrl = '/books/catatan-ringkas-dalam-belajar.pdf';
 
+const detailLabelClassName =
+  'text-body-xs font-semibold tracking-wider text-neutral-500';
+
+const detailValueClassName =
+  'text-body-sm font-normal leading-relaxed text-neutral-400 lg:text-body-lg';
+
+function WrittenWork() {
   return (
     <section id='karya-tulis' className='relative flex flex-col pt-7xl'>
-      <div className='flex flex-col gap-xl'>
-        <span className='text-body-md font-normal text-neutral-25 lg:text-body-xl'>
-          KARYA TULIS
-        </span>
+      <div className='flex flex-col gap-5xl'>
+        {/* Section Heading */}
+        <div className='flex flex-col gap-xl'>
+          <span className='text-body-md font-normal text-primary-200 lg:text-body-xl'>
+            KARYA TULIS
+          </span>
 
-        <div className='flex flex-col-reverse items-center md:flex-row md:items-stretch gap-4xl'>
-          <div className='flex flex-col gap-xl'>
-            <h2 className='text-display-md font-semibold lg:text-display-lg'>
-              Catatan Ringkas dalam Belajar
-            </h2>
+          <h2 className='text-display-md font-semibold lg:text-display-lg'>
+            Catatan Ringkas dalam Belajar
+          </h2>
+        </div>
 
-            <div>
-              <p>Judul</p>
-              <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
-                Catatan ringkas dalam belajar.
+        {/* Book Content */}
+        <div className='grid grid-cols-1 items-center gap-5xl rounded-2xl border border-neutral-800 bg-neutral-950/40 p-xl md:grid-cols-[0.8fr_1.2fr] md:gap-7xl md:p-5xl lg:p-6xl'>
+          {/* Book Cover */}
+          <div className='mx-auto w-full max-w-80 md:max-w-100'>
+            <div className='overflow-hidden rounded-xl border border-neutral-700 bg-neutral-900 shadow-2xl'>
+              <img
+                src={bookCover}
+                alt='Cover Catatan Ringkas dalam Belajar'
+                className='block h-auto w-full object-cover transition-transform duration-500 hover:scale-[1.02]'
+              />
+            </div>
+          </div>
+
+          {/* Book Information */}
+          <div className='flex flex-col gap-4xl'>
+            <div className='flex flex-col gap-sm'>
+              <span className={detailLabelClassName}>PENULIS</span>
+
+              <p className='text-body-lg font-semibold text-neutral-25 lg:text-display-xs'>
+                Abul Mundzir Abdurrahman Alisi
               </p>
             </div>
 
-            <div>
-              <p>Penulis</p>
-              <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
-                Abul Mundzir Abdurrahman Alisi.
-              </p>
-            </div>
+            <div className='h-px w-full bg-neutral-800' />
 
-            <div>
-              <p>Deskripsi</p>
-              <p className='text-body-sm font-normal text-neutral-400 lg:text-body-lg'>
+            <div className='flex flex-col gap-md'>
+              <span className={detailLabelClassName}>DESKRIPSI</span>
+
+              <p className={detailValueClassName}>
                 Catatan ringkas yang disusun oleh Abul Mundzir Abdurrahman
                 Alisi, berisi pembahasan seputar keutamaan ilmu, metode belajar,
                 tahapan menuntut ilmu, pengelolaan waktu, serta nasihat dan
@@ -42,28 +62,28 @@ function WrittenWork() {
               </p>
             </div>
 
-            <div className='flex flex-wrap gap-lg'>
+            {/* Action Buttons */}
+            <div className='flex flex-wrap items-center gap-lg pt-md'>
               <a
                 href={bookUrl}
                 target='_blank'
                 rel='noopener noreferrer'
-                className='text-neutral-300 hover:text-base-white transition-colors font-semibold text-body-lg'
+                className='inline-flex items-center gap-sm rounded-lg bg-primary-400 px-2xl py-lg text-body-sm font-semibold text-base-white transition-colors duration-300 hover:bg-primary-300'
               >
+                <BookOpen size={18} aria-hidden='true' />
                 Baca Buku
+                <ArrowUpRight size={16} aria-hidden='true' />
               </a>
 
               <a
                 href={bookUrl}
                 download
-                className='text-neutral-300 hover:text-base-white transition-colors font-semibold text-body-lg'
+                className='inline-flex items-center gap-sm rounded-lg border border-neutral-700 px-2xl py-lg text-body-sm font-semibold text-neutral-300 transition-colors duration-300 hover:border-neutral-500 hover:bg-neutral-900 hover:text-base-white'
               >
+                <Download size={18} aria-hidden='true' />
                 Download PDF
               </a>
             </div>
-          </div>
-
-          <div className='border max-w-80 md:max-w-100 object-cover'>
-            <img src={bookCover} alt='Cover Catatan Ringkas dalam Belajar' />
           </div>
         </div>
       </div>
