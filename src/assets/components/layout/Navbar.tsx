@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { AnimatePresence, motion } from 'framer-motion';
 
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -30,7 +31,7 @@ function Navbar() {
           aria-expanded={isMenuOpen}
           aria-controls='mobile-navigation'
           onClick={() => setIsMenuOpen((prev) => !prev)}
-          className='md:hidden text-neutral-300 hover:text-base-white transition-colors cursor-pointer h-12'
+          className='md:hidden text-neutral-300 hover:text-base-white transition-colors cursor-pointer h-12 relative z-60'
         >
           {isMenuOpen ? <X /> : <Menu />}
         </button>
@@ -111,83 +112,101 @@ function Navbar() {
       </div>
 
       {/* Mobile Navigation */}
-      {isMenuOpen && (
-        <div
-          id='mobile-navigation'
-          className='md:hidden flex flex-col inset-0 z-50 backdrop-blur-lg h-screen pt-4xl'
-        >
-          <a
-            href='#beranda'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
+      <AnimatePresence>
+        {isMenuOpen && (
+          <motion.div
+            id='mobile-navigation'
+            initial={{ x: '100%' }}
+            animate={{ x: 0 }}
+            exit={{ x: '100%' }}
+            transition={{
+              duration: 1,
+              ease: [0.22, 1, 0.36, 1],
+            }}
+            className='fixed inset-0 z-50 flex h-screen flex-col overflow-y-auto bg-base-black/95 pt-4xl backdrop-blur-lg md:hidden'
           >
-            Beranda
-          </a>
-          <a
-            href='#tentang'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Tentang
-          </a>
-          <a
-            href='#pendidikan'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Pendidikan
-          </a>
-          <a
-            href='#keilmuan'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Keilmuan
-          </a>
-          <a
-            href='#guru'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Guru
-          </a>
-          <a
-            href='#qiraah'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Qira'ah
-          </a>
-          <a
-            href='#pengalaman-mengajar'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Pengalaman Mengajar
-          </a>
-          <a
-            href='#kitab'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Kitab
-          </a>
-          <a
-            href='#karya-tulis'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Karya Tulis
-          </a>
-          <a
-            href='#kontak'
-            className={mobileLinkClassName}
-            onClick={handleMobileLinkClick}
-          >
-            Informasi Kontak
-          </a>
-        </div>
-      )}
+            <a
+              href='#beranda'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Beranda
+            </a>
+
+            <a
+              href='#tentang'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Tentang
+            </a>
+
+            <a
+              href='#pendidikan'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Pendidikan
+            </a>
+
+            <a
+              href='#keilmuan'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Keilmuan
+            </a>
+
+            <a
+              href='#guru'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Guru
+            </a>
+
+            <a
+              href='#qiraah'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Qira'ah
+            </a>
+
+            <a
+              href='#pengalaman-mengajar'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Pengalaman Mengajar
+            </a>
+
+            <a
+              href='#kitab'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Kitab
+            </a>
+
+            <a
+              href='#karya-tulis'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Karya Tulis
+            </a>
+
+            <a
+              href='#kontak'
+              className={mobileLinkClassName}
+              onClick={handleMobileLinkClick}
+            >
+              Informasi Kontak
+            </a>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </nav>
   );
 }
