@@ -16,7 +16,7 @@ const qiraahData = {
       name: 'Riwayat Syu’bah',
       title: 'Syu’bah ‘an Ashim',
       narrator:
-        'Al-Imam Al-Hujjah Abu Bakr Syu’bah bin Ayyasy Al-Asadi Al-Kufi',
+        'Al-Imam Al-Hujjah Al-Muqri’ Abu Bakr Syu’bah bin Ayyasy Al-Asadi Al-Kufi',
     },
   ],
 };
