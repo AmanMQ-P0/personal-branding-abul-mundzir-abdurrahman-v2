@@ -94,6 +94,12 @@ function Navbar() {
                 Kitab
               </a>
               <a
+                href='#karya-tulis'
+                className='text-body-md font-normal w-full text-neutral-300 hover:text-base-white transition-colors h-10 flex justify-start items-center hover:bg-base-white/5 pl-lg'
+              >
+                Karya Tulis
+              </a>
+              <a
                 href='#kontak'
                 className='text-body-md font-normal w-full text-neutral-300 hover:text-base-white transition-colors h-10 flex justify-start items-center hover:bg-base-white/5 pl-lg'
               >
@@ -165,6 +171,13 @@ function Navbar() {
             onClick={handleMobileLinkClick}
           >
             Kitab
+          </a>
+          <a
+            href='#karya-tulis'
+            className={mobileLinkClassName}
+            onClick={handleMobileLinkClick}
+          >
+            Karya Tulis
           </a>
           <a
             href='#kontak'
