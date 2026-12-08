@@ -2,7 +2,7 @@ import ScrollReveal from '../ui/ScrollReveal';
 
 function About() {
   return (
-    <section id='tentang' className='pt-7xl'>
+    <section id='tentang' className='pt-7xl pb-xl'>
       <div className='flex'>
         {/* Section Heading */}
         <div className='flex flex-col gap-xl'>
